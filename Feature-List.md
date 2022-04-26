@@ -1,4 +1,4 @@
-# MVP List
+# Feature List
 
 [To the Moon] is a clone of Robinhood application and is for registered users to invest in different stock options.
 
