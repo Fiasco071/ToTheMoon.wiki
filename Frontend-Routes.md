@@ -40,4 +40,4 @@ Both CRUD features and bonus feature will be handled dynamically on a single pag
 
  
 
-Refer to wiki page for  [Wireframe](https://github.com/Fiasco071/ToTheMoon/wiki/Wireframe)
+Refer to [Wireframe](https://github.com/Fiasco071/ToTheMoon/wiki/Wireframe)
