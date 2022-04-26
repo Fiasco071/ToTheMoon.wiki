@@ -26,7 +26,6 @@ To the Moon is a clone of Robinhood for users to invest in different stock optio
 
 ## 4. Live Dashboard
 
-* Logged-out-users can view Live Dashboard with assorted stock options (most popular).
 * Logged-in-users can view Live Dashboard with assorted stock options (Asset list).
 
 ## 5. Search
